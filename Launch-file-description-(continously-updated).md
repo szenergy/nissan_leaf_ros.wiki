@@ -1,6 +1,7 @@
 Last updated: 2020.04.19
 
 # Launch file description
+This page describes the launch file descriptions found in the __nissan_bringup__ package.
 
 ## Folder organization
 In the _launch_ folder, launch files are organized as the following:
