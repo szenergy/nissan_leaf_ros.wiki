@@ -7,6 +7,7 @@ In the _launch_ folder, launch files are organized as the following:
 - __low_level__: launch files to bringup low-level vehicle control related drivers.
 - __sensory__: launch files to bringup sensors.
 - __test__: launch files for test purposes only.
+- __tf_setup__: launch files to bringup direct-GPS localization in UTM absolute frame. WARNING! Always use RTK-capable sensor for these launch files.
 - __obsolete__: don't care about it, this folder contains reference launch files to create new launch files.
 
 ## Launch file description
