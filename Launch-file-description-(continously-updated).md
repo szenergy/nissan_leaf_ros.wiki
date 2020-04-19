@@ -1,6 +1,15 @@
 Last updated: 2020.04.19
 
 # Launch file description
+
+## Folder organization
+In the _launch_ folder, launch files are organized as the following:
+- __low_level__: launch files to bringup low-level vehicle control related drivers.
+- __sensory__: launch files to bringup sensors.
+- __test__: launch files for test purposes only.
+- __obsolete__: don't care about it, this folder contains reference launch files to create new launch files.
+
+## Launch file description
 The following launch files are the top-level launch files:
 - __nissan.leaf.bringup.2020.A.launch__: most recent version containing every sensor and actuator required for data-acquisition and stanadard operation (camera, LIDAR, CAN interface)
 - __nissan.leaf.bringup.launch__: all sensors, without the camera
