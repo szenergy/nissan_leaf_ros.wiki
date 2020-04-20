@@ -7,8 +7,8 @@ Ensure that your computer is equipped at least with the following:
 Also, Autoware (autoware.ai) is useful as ever.
 # Preliminaries
 The launch files are named in the following convention:
-- __ABS__: global frame is defined in the UTM frame. Useful, when a precise GNSS source is available.
-- __REL__: relative to starting point. Useful, if no reliable GNSS source is available.
+- __ABS__: global frame is defined in the UTM frame. Useful when a precise GNSS source is available.
+- __REL__: relative to starting point. Useful when no reliable GNSS source is available.
 
 # Start Nissan leaf in simulation
 Ensure that you have downloaded __szenergy-gazebo__ in your workspace. After you have built your workspace, issue the following commands (all in a separate terminal):
