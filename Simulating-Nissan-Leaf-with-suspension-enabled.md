@@ -12,3 +12,9 @@ To change physics engine for a simulation session, start Gazebo with the followi
 ```
 rosrun gazebo_ros gzserver -e bullet
 ```
+
+## Load Nissan Leaf with suspension
+As you have a Gazebo running with the proper physics engine, you can load it now:
+```bash
+roslaunch nissan_gazebo_sim nissan.leaf.3d.gen.suspension.launch
+```
