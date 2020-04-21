@@ -20,6 +20,4 @@ roslaunch nissan_sim_bringup test.localtrajectory.abs.launch
 Enjoy your very own Nissan Leaf test vehicle in simulation!
 
 # Issues
-The simulation CPU usage is considerably high. The collision geometry is currently low-poly.
-
-The problem is traced back to the update model of the simulation plugin. Hopefully, this problem will be fixed soon.
+The simulation CPU usage is considerably high. The problem is traced back to the update model of the simulation plugin. Hopefully, this problem will be fixed soon.
