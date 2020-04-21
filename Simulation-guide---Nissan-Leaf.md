@@ -4,7 +4,7 @@ Ensure that your computer is equipped at least with the following:
 - At least 4-cores on your CPU
 - 16 GB memory at least
 
-Also, Autoware (autoware.ai) is useful as ever.
+Also, Autoware (autoware.ai) is as useful as ever.
 # Preliminaries
 The launch files are named in the following convention:
 - __ABS__: global frame is defined in the UTM frame. Useful when a precise GNSS source is available.
