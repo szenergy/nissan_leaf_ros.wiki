@@ -38,6 +38,8 @@ roslaunch nissan_autoware_launch nissan_voxel_filter.launch
 ```
 
 # NDT lokalizáció
+RUntime manager segítségével indítsuk el az __ndt_matching__ programot:
+- Iterációk száma: 40
 Ellenőrizzük az _ndt_pose_ topik kimenetét! Ha közel a GPS-hez hasonló értéket kapunk, rendben vagyunk!
 
 Ellenőrzés a __pose_eval.py__ script segítségével (NDT és Kálmán-szűrő által előállított póz is ellenőrizhető).
