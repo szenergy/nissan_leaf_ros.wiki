@@ -28,7 +28,8 @@ roslaunch nissan_autoware_launch points_concat_all.launch
 
 # Voxel szűrés
 A két LIDAR hatalmas adatmennyiségben állít elő adatot, ami nem feltétlenül szükséges egy transzformáció előállításához. Esetünkben a következő paraméterezése a szűrésnek megfelelő az NDT működtetéséhez:
-- Voxel levél méret: 3.15
+- Voxel levél méret: 1.5 
+  - 3.15 és 4.15 is tesztelve lett, ezek kicsit pontatlanabb eredményt adnak.
 
 A szűrt pontfelhő a __filtered_points__ topikon elérhető.
 
@@ -40,6 +41,8 @@ roslaunch nissan_autoware_launch nissan_voxel_filter.launch
 # NDT lokalizáció
 RUntime manager segítségével indítsuk el az __ndt_matching__ programot:
 - Iterációk száma: 40
+- Odometria segítségével stabilizálható a becslés (_Use odometry_ checkbox). Ez olyankor probléma, ha olyan helyen vezetünk, ahol a LIDAR alacson intenzitású mértékeket mér (pl. üvegfalak). A bemeneti sebesség előállítható saját odometria, vagy a __can2odom__ Autoware node segítségével.
+
 Ellenőrizzük az _ndt_pose_ topik kimenetét! Ha közel a GPS-hez hasonló értéket kapunk, rendben vagyunk!
 
 Ellenőrzés a __pose_eval.py__ script segítségével (NDT és Kálmán-szűrő által előállított póz is ellenőrizhető).
