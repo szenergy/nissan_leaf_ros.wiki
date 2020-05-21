@@ -7,7 +7,7 @@ We expect to have the following configuration:
 ## Fix issues
 
 ### Camera calibration node
-Refer to this issue: https://answers.ros.org/question/332086/error-when-building-package-of-calibration_publisher-while-installing-autoware/
+This issue is referred in the following post: https://answers.ros.org/question/332086/error-when-building-package-of-calibration_publisher-while-installing-autoware/
 
 In the node source, comment the following line:
 ```cpp
