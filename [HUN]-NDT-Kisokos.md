@@ -1,9 +1,16 @@
 # Autoware térkép készítés
-A térképet rosbag fájlból lehet készíteni.
-A térkp készítésének menete:
-1. A _simulation_ fülön töltsük be a rosbaget, indítsuk el majd nyomjunk rá a pause-gombra mikor a playing 0-1%-on áll.
+A térképet rosbag fájlból lehet készíteni a runtime manager segítségével.
+A térkép készítésének menete:
+1. A _simulation_ fülön töltsük be a rosbaget, indítsuk el majd nyomjunk rá a Pause-gombra mikor a playing 0-1%-on áll.
 1. A _setup_ fülön nyomjunk rá a TF gombra és a Vehicle Model-re ( csak a _robot_description_ paramétert adja meg)
-1. Az ndt_mapping bemenetként node csak a _/points_raw_ topicot fogadja el. Ha egyesített pontfelhőt használunk a _points_concat_ node kimenete legyen ez. 
+1. Az ndt_mapping bemenetként node csak a _/points_raw_ topicot fogadja el. Ha egyesített pontfelhőt használunk a _points_concat_ node kimenete legyen ez. Egyébként használjuk a topic_tools relay -t a topic átnevezéséhez.
+1. A paraméterek beállítása után pipáljuk ki az _ndt_mapping_ checkboxot a _computing _fülön.
+1. Indítsuk el újra a _simulation_ fülön a rosbaget, majd nyomjunk rá a Pause-ra mielőtt a playing elérné a 100%-ot 
+1. **Várjuk meg amíg a térkép elkészül**. A térképet .pcd fájlként menteni tudjuk. A mentést az ndt_mapping pararméterei alatt található PCD OUTPUT gombal tudjuk elvégezni.
+
+**A térkép betöltése:**
+1. A runtime manager _map_ fülén, a ref gomb segítségével válaszuk ki a .pcd fájlt, majd nyomjuk meg a Point Cloud gombot.
+1. A betöltés után a térkép a _/points_map_ topicon lesz elérhető.
    
 
 
