@@ -1,3 +1,12 @@
+# Autoware térkép készítés
+A térképet rosbag fájlból lehet készíteni.
+A térkp készítésének menete:
+1. A _simulation_ fülön töltsük be a rosbaget, indítsuk el majd nyomjunk rá a pause-gombra mikor a playing 0-1%-on áll.
+1. A _setup_ fülön nyomjunk rá a TF gombra és a Vehicle Model-re ( csak a _robot_description_ paramétert adja meg)
+1. Az ndt_mapping bemenetként node csak a _/points_raw_ topicot fogadja el. Ha egyesített pontfelhőt használunk a _points_concat_ node kimenete legyen ez. 
+   
+
+
 # Autoware NDT lokalizáció (Nissan Leaf)
 Az NDT egy illesztési eljárás, ami egy referencia pontfelhőhöz igazítja az aktuálisan mérhető pontfelhőt, aminek eredménye egy homogén transzformáció.
 
