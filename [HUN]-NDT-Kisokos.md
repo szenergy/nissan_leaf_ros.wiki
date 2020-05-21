@@ -28,20 +28,33 @@ roslaunch nissan_autoware_launch points_concat_all.launch
 
 # Voxel szűrés
 A két LIDAR hatalmas adatmennyiségben állít elő adatot, ami nem feltétlenül szükséges egy transzformáció előállításához. Esetünkben a következő paraméterezése a szűrésnek megfelelő az NDT működtetéséhez:
-- Voxel levél méret: 1.5 
+- Voxel levél méret [méterben]: 1.5 
   - 3.15 és 4.15 is tesztelve lett, ezek kicsit pontatlanabb eredményt adnak.
+  - 5m felett nem működőképes.
 
 A szűrt pontfelhő a __filtered_points__ topikon elérhető.
 
-A launch fájl, ami elindítja a konkatenálást runtime manager használata nélkül:
+A launch fájl, ami elindítja a voxel szűrést runtime manager használata nélkül:
 ```bash
 roslaunch nissan_autoware_launch nissan_voxel_filter.launch
 ```
 
 # NDT lokalizáció
-RUntime manager segítségével indítsuk el az __ndt_matching__ programot:
-- Iterációk száma: 40
-- Odometria segítségével stabilizálható a becslés (_Use odometry_ checkbox). Ez olyankor probléma, ha olyan helyen vezetünk, ahol a LIDAR alacson intenzitású mértékeket mér (pl. üvegfalak). A bemeneti sebesség előállítható saját odometria, vagy a __can2odom__ Autoware node segítségével.
+Runtime manager segítségével indítsuk el az __ndt_matching__ programot:
+- Iterációk száma: 50
+  - 30-40 mellett referencia ROSBAG-en működött.
+- Odometria segítségével stabilizálható a becslés (_Use odometry_ checkbox). Ez olyankor probléma, ha olyan helyen vezetünk, ahol a LIDAR alacsony intenzitású mértékeket mér (pl. üvegfalak). A bemeneti sebesség előállítható saját kinematikai modell, vagy a __can2odom__ Autoware node segítségével.
+- Megfelelő GNSS forrás esetén beállítható a GNSS alapján történő póz beállítás
+
+Az __ndt_matching__ a következő topikokon vár üzeneteket:
+- __filtered_points__: szűrt pontok (pl.: __voxel_grid_filter__), pontfelhő
+- __points_map__: referencia pontfelhő (__ndt_mapping__ eredménye).
+- __gnss_pose__: GNSS szenzor által előállított referencia póz.
+- __vehicle/odom__: jármű kinematikai modell alapján számolt odometria.
+- __imu_raw__: állítható, IMU bemenet (elég sok IMU forrás rendelkezésre áll)
+
+Kimeneti topikok (a lista nem teljes):
+- __ndt_pose__: az NDT eljárás által megbecsült póz.
 
 Ellenőrizzük az _ndt_pose_ topik kimenetét! Ha közel a GPS-hez hasonló értéket kapunk, rendben vagyunk!
 
