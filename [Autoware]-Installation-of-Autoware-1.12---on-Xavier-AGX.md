@@ -1,4 +1,8 @@
 # Preliminaries
+We expect to have the following configuration:
+- NVIDIA Jetson Xavier AGX
+- Ubuntu Bionic 18.04, Jetpack 4.3
+- ROS Melodic
 
 ## Fix issues
 
