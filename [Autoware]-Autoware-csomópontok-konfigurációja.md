@@ -24,5 +24,5 @@ Fontos a megfelelő típus és céltopik megadása az argumentumok között. Ese
 A teljes launch fájl elérhető itt: https://github.com/szenergy/nissan_leaf_ros/blob/master/nissan_autoware_launch/launch/nissan_voxel_filter.launch
 
 # Paraméterezéssel nem konfigurálható node-ok listája
-A következő node-ok csak topikokon keresztül konfigurálható:
+A következő node-ok csak topikokon keresztül konfigurálható (a lista még nem teljes):
 - __voxel_grid_filter__
