@@ -6,6 +6,8 @@ Az Autoware esetében a csomópontok a következőképpen konfigurálhatók:
 Sajnos, bizonyos csomópontok nem konfigurálhatók paraméterezéssel, kizárólag topikokon keresztül. Például ilyen a __voxel_grid_filter__ is, az NDT illesztés egy előfeltétele. Így ha launch fájl segítségével indítanánk el, szükséges egy publisher topikot is elindítani a megfelelő topik mellett.
 
 ## Példa: Voxel Grid Filter
+Először is a __voxel_grid_filter__ elindítása szükséges.
+
 Érdemes a paramétereket egy YAML fájlban tárolni, amiket indításkor kiolvasunk. Például a következő paramétereket szeretnénk beállítani a voxel szűrőnek (a fájlt valahol a package-ben hozzuk létre, például a _param_ mappában):
 ```yaml
 voxel_leaf_size: 2.5
@@ -18,6 +20,8 @@ Ezután a paraméter fájlt beolvashatjuk a topik pulbisherher (a lényeg a _--f
 Fontos a megfelelő típus és céltopik megadása az argumentumok között. Esetünkben:
 - Típus: __autoware_config_msgs/ConfigVoxelGridFilter__
 - Topiknév: __/config/voxel_grid_filter__
+
+A teljes launch fájl elérhető itt: https://github.com/szenergy/nissan_leaf_ros/blob/master/nissan_autoware_launch/launch/nissan_voxel_filter.launch
 
 # Paraméterezéssel nem konfigurálható node-ok listája
 A következő node-ok csak topikokon keresztül konfigurálható:
