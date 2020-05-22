@@ -11,8 +11,16 @@ A térkép készítésének menete:
 **A térkép betöltése:**
 1. A runtime manager _map_ fülén, a ref gomb segítségével válaszuk ki a .pcd fájlt, majd nyomjuk meg a Point Cloud gombot.
 1. A betöltés után a térkép a _/points_map_ topicon lesz elérhető.
-   
 
+### NDT_mapping paraméterek:
+* **Resulution**: A térkép felbontása [m], alap érték 1 méter
+* **Step Size**: Az iterációk közötti érték növekedés [m], alap érték 0.1 méter
+* **Transformation Epsilon**: Konvergencia határérték [m], alap érték 0.01 méter
+* **Maximum Iterations**: Iterációk számának maximuma [db], alap érték 30
+* **Leaf Size**: Voxel szűrő mérete [m^3], alap érték 1 m^3
+* **Minimum Scan Range**
+* **Maximum Scan Range** 
+   
 
 # Autoware NDT lokalizáció (Nissan Leaf)
 Az NDT egy illesztési eljárás, ami egy referencia pontfelhőhöz igazítja az aktuálisan mérhető pontfelhőt, aminek eredménye egy homogén transzformáció.
@@ -60,7 +68,13 @@ Runtime manager segítségével indítsuk el az __ndt_matching__ programot:
 - Iterációk száma: 50
   - 30-40 mellett referencia ROSBAG-en működött.
 - Odometria segítségével stabilizálható a becslés (_Use odometry_ checkbox). Ez olyankor probléma, ha olyan helyen vezetünk, ahol a LIDAR alacsony intenzitású mértékeket mér (pl. üvegfalak). A bemeneti sebesség előállítható saját kinematikai modell, vagy a __can2odom__ Autoware node segítségével.
-- Megfelelő GNSS forrás esetén beállítható a GNSS alapján történő póz beállítás
+
+- **Kezdeti érték:**
+**Ha a kezdeti érték nem megfelelő, kicsi az esély a megfelelő a lokalizációra!**
+A kezdeti érték 2 módon adható meg:
+  - A map frame-ben való koordináták megadásával
+  - Megfelelő GNSS forrás esetén beállítható a GNSS alapján történő póz beállítás
+
 
 Az __ndt_matching__ a következő topikokon vár üzeneteket:
 - __filtered_points__: szűrt pontok (pl.: __voxel_grid_filter__), pontfelhő
