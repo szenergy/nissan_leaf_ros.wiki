@@ -1,5 +1,5 @@
-# Autoware térkép készítés
-A térképet rosbag fájlból lehet készíteni a runtime manager segítségével.
+# Autoware NDT térkép készítés
+A térképet rosbag fájlból lehet készíteni a **runtime manager** segítségével.
 A térkép készítésének menete:
 1. A _simulation_ fülön töltsük be a rosbaget, indítsuk el majd nyomjunk rá a Pause-gombra mikor a playing 0-1%-on áll.
 1. A _setup_ fülön nyomjunk rá a TF gombra és a Vehicle Model-re ( csak a _robot_description_ paramétert adja meg)
@@ -81,4 +81,4 @@ Launch fájlok kezeléséhez a következő repót kezeljük: https://github.com/
 
 A wiki oldalt @umiklos mérései alapján, @kyberszittya állította össze.
 
-Utolsó módosítás: 2020.05.20
+Utolsó módosítás: 2020.05.22
