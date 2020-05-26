@@ -113,11 +113,13 @@ Ellenőrizzük az _ndt_pose_ topik kimenetét! Ha közel a GPS-hez hasonló ért
 Ellenőrzés a __pose_eval.py__ script segítségével (NDT és Kálmán-szűrő által előállított póz is ellenőrizhető).
 
 # GPS vs NDT
-**Megjegyzés:**: Az NDT alpvetően a map .pcd koordináta rendszerbe lokalizál az origo [0,0,0,0,0,0] vektor. A gps el való összevetéshez az origót az _/gnss_pose_ kezdeti értékébe toltuk. A kettő görbe eltérését ez is okozhatja. 
--  A rosbagből utólag előállított NDT:  
-![ndt_vs_gnss_autoware](https://user-images.githubusercontent.com/51919446/82909448-977aa080-9f69-11ea-82f7-3bf938eb6473.png)
+ 
+-  A rosbagből utólag előállított NDT (gnss kezdeti pozíció használatával):  
+A 3 görbe egymáshoz közel van viszont az ndt nincs tökéletesen paraméterezve 
+![ndt_nova_gnss_good](https://user-images.githubusercontent.com/51919446/82920315-6f923980-9f77-11ea-9b65-a23e14ab150f.png)
 
 - Az online mérésből készült NDT:
+**Megjegyzés:**: Az NDT alpvetően a map .pcd koordináta rendszerbe lokalizál az origo [0,0,0,0,0,0] vektor. A gps el való összevetéshez az origót az _/gnss_pose_ kezdeti értékébe toltuk. Az ndt elcsúszását  eltérését ez okozza.
 ![ndt_gnss_nova3](https://user-images.githubusercontent.com/51919446/82911318-078a2600-9f6c-11ea-82d8-05384ded00d3.png)
 
 
