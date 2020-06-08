@@ -4,8 +4,8 @@ A mérést 2020.03.31-én végeztük
 
 # GNSS
 A gnss a duro használatával készült
- ![gnss](https://user-images.githubusercontent.com/51919446/83867861-5f721b00-a72a-11ea-9caa-ebf11b0c742a.png)
-
+ ![Figure_5](https://user-images.githubusercontent.com/51919446/84032988-7cac2100-a998-11ea-980e-36f3034d271a.png)
+A piros pont a kezdőpont
 # NDT GNSS használatával odometria nélkül
 ![Figure_2](https://user-images.githubusercontent.com/51919446/84028546-330c0800-a991-11ea-92d0-a47525332666.png)
 
