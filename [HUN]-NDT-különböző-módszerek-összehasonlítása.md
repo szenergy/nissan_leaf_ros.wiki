@@ -1,9 +1,9 @@
 A mérést 2020.03.31-én végeztük
 
-**A különböző ndt-ket utólag az autoware node használatával végeztük.**
+**A különböző NDT-ket utólag az autoware node használatával végeztük.**
 
 # GNSS
-A gnss a duro használatával készült
+A GNSS a duro szenzor használatával készült
  ![Figure_5](https://user-images.githubusercontent.com/51919446/84032988-7cac2100-a998-11ea-980e-36f3034d271a.png)
 A piros pont a kezdőpont
 # NDT GNSS használatával odometria nélkül
