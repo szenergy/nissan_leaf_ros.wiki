@@ -1,4 +1,8 @@
 # Autoware NDT térkép készítés
+Autoware.ai 1.13 verzióhoz. Az angolnyelvű leírás itt érhető el:
+
+https://autowarefoundation.gitlab.io/autoware.auto/AutowareAuto/ndt-review.html
+
 A térképet rosbag fájlból lehet készíteni a **runtime manager** segítségével.
 A térkép készítésének menete:
 1. A _simulation_ fülön töltsük be a rosbaget, indítsuk el majd nyomjunk rá a Pause-gombra mikor a playing 0-1%-on áll.
